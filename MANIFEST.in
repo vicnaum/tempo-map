@@ -1,0 +1,12 @@
+include CHANGELOG.md
+include scripts/benchmark.py
+include docs/architecture.md docs/observation-contract.md docs/tempo-map-format.md
+include docs/decoder-design.md docs/benchmark-method.md docs/windows.md
+recursive-include tests/contracts *.py
+recursive-include tests/integration *.py
+recursive-include tests/synthetic *.py
+recursive-include tests/unit *.py
+prune artifacts
+prune models.local
+prune worktrees
+global-exclude .DS_Store *.py[cod]
